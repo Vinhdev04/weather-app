@@ -29,7 +29,8 @@
 
 ## 🚀 Xem Trực Tiếp
 
-👉 [Xem demo tại đây](https://your-live-demo-link.com)
+👉 [Xem demo tại đây](https://vinhdev04.github.io/weather-app/)
+👉 [Xem demo tại đây](https://weather-app-ten-psi-16.vercel.app/)
 
 ---
 
