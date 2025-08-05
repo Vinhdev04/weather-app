@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App 💧</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Favicon -->
+    <link
+      rel="shortcut icon"
+      href="./assets/Images/favicon.webp"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="weather animated fadeIn">
+      <!-- Thanh tìm kiếm -->
+      <div class="search">
+        <input
+          type="search"
+          class="search-input"
+          spellcheck="false"
+          placeholder="Nhập tên thành phố..."
+          value=""
+        />
+        <button class="search-btn">
+          <img
+            src="./assets/Images/search.png"
+            alt="search"
+            class="search-icon"
+          />
+        </button>
+      </div>
+
+      <!-- Thông tin thời tiết -->
+      <div class="weather-info">
+        <img
+          src="./assets/Images/clouds.png"
+          alt="weather icon"
+          class="weather-icon"
+        />
+        <h1 class="weather-temp">20°C</h1>
+        <h2 class="weather-city">Hà Nội</h2>
+
+        <!-- Chi tiết độ ẩm & gió -->
+        <div class="weather-details">
+          <div class="detail-box">
+            <img src="./assets/Images/humidity.png" alt="Humidity" />
+            <div class="text">
+              <p class="value weather-humidity">50%</p>
+              <p>Độ ẩm</p>
+            </div>
+          </div>
+          <div class="detail-box">
+            <img src="./assets/Images/wind.png" alt="Wind Speed" />
+            <div class="text">
+              <p class="value weather-wind">20 km/h</p>
+              <p>Tốc độ gió</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Script -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/main.js"></script>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+  </body>
+</html>
